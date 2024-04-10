@@ -20,3 +20,4 @@ def load_project(path):
     with open(path, 'r', encoding='utf-8') as f:
         data = json.load(f)
     return data
+
