@@ -39,3 +39,4 @@ def compute_3d_points(pts1, pts2, f_mm, sensor_mm, baseline_mm, img_w, img_h):
     summary = {'width_mm': width_mm, 'height_mm': height_mm}
     return results, summary
 
+
